@@ -2,3 +2,4 @@
 environment=test
 port=8080
 timeout=30
+log_level=info
